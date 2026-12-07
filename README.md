@@ -20,22 +20,23 @@ To run the program click WindowsFormApp1.exe to run the program.
 
 # Simple Guide To How The Circuit Smulator Works
 When program starts it will start in this form:\
-<img width="1095" height="745" alt="image" src="https://github.com/user-attachments/assets/741eaf2d-e04c-446f-9c70-3c559d27f5b3" />
+<img width="1090" height="742" alt="image" src="https://github.com/user-attachments/assets/40975f83-148a-4712-a785-d40d92d7624b" />
+
 
 This is how it will look like when a component is required to be placed, to open and close the toolstrip menu with all the components the user only has to press on the category they wish to use, or close:\
-<img width="1185" height="120" alt="image" src="https://github.com/user-attachments/assets/c9a44ac8-4e10-442d-9742-12fe2a87819d" />
+<img width="1078" height="125" alt="image" src="https://github.com/user-attachments/assets/fe980358-c9ef-408c-b95c-5c2ff7d4b21e" />
 
 This is is the Item list for all the components and their category:\
 <img width="502" height="330" alt="image" src="https://github.com/user-attachments/assets/530c22a5-11ea-4566-a2d0-3f35fb457469" />
 
 This is how the program looks when it runs with a simple circuit design:\
-<img width="1092" height="747" alt="image" src="https://github.com/user-attachments/assets/194eee2f-c776-4662-9f15-ef385b91eb6a" />
+<img width="1092" height="743" alt="image" src="https://github.com/user-attachments/assets/cc3f8fba-edea-489e-bb8c-9f77f46abb27" />
 
 By clicking the simulate button, a prompt with all of the components statistics will appear:\
-<img width="515" height="388" alt="image" src="https://github.com/user-attachments/assets/c50eaae3-9e68-4dad-8148-b7c1e6d8be2f" />
+<img width="508" height="647" alt="image" src="https://github.com/user-attachments/assets/499f841a-2a3e-4d4a-a0a7-481e4d27a553" />
 
 By clicking Ok the next page will appear which will provide a simpler version of the statistics for the entire circuit:\
-<img width="242" height="212" alt="image" src="https://github.com/user-attachments/assets/1d9415bf-8b02-4fb0-945e-93be81ec3a64" />
+<img width="242" height="210" alt="image" src="https://github.com/user-attachments/assets/877863ea-8e01-4057-883a-4c51079ae14c" />
 
 Then the original form will change to:\
 <img width="1093" height="747" alt="image" src="https://github.com/user-attachments/assets/102d2279-35ad-4bed-93ac-caa890831304" />
