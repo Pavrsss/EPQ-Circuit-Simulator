@@ -31,14 +31,12 @@ By clicking the simulate button, a prompt with all of the components statistics 
 
 By clicking Ok the next page will appear which will provide a simpler version of the statistics for the entire circuit:\
 <img width="242" height="210" alt="image" src="https://github.com/user-attachments/assets/877863ea-8e01-4057-883a-4c51079ae14c" />
-
-Then the original form will change to:\
-<img width="1093" height="747" alt="image" src="https://github.com/user-attachments/assets/102d2279-35ad-4bed-93ac-caa890831304" />
+To return back to the simulator the user must press Ok again.\
 
 The user has the ability to change the range of values for the battery from 0 to 250V and the resistor from 0 to 500 Ohms. \
 The default for the battery is 10V and for the resistor is 100 Ohms.\
 It is a simple slider design to change the values. So that the slider occurs, the user has to press on the component they wish to change the values of:\
-<img width="242" height="172" alt="image" src="https://github.com/user-attachments/assets/0d80ec08-5824-4cec-ad45-3014cdbb7919" />
+<img width="322" height="192" alt="image" src="https://github.com/user-attachments/assets/aaf9241c-90c3-4376-9881-5c242cc307aa" />
 
 To delete components all the user has to do is to is drag the component over the bin icon and it will delete the component and will detach all the components and wires connected to that specific component.
 
