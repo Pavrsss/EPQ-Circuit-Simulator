@@ -20,9 +20,6 @@ When program starts it will start in this form:\
 This is how it will look like when a component is required to be placed, to open and close the toolstrip menu with all the components the user only has to press on the category they wish to use, or close:\
 <img width="1078" height="125" alt="image" src="https://github.com/user-attachments/assets/fe980358-c9ef-408c-b95c-5c2ff7d4b21e" />
 
-This is is the Item list for all the components and their category:\
-<img width="502" height="330" alt="image" src="https://github.com/user-attachments/assets/530c22a5-11ea-4566-a2d0-3f35fb457469" />
-
 This is how the program looks when it runs with a simple circuit design:\
 <img width="1092" height="743" alt="image" src="https://github.com/user-attachments/assets/cc3f8fba-edea-489e-bb8c-9f77f46abb27" />
 
