@@ -4,19 +4,13 @@ Currently this project has 1 design and is close to finishing its second design.
 
 # Tutorial on how to download and run the program
 Press on <> Code at the top\
-<img width="633" height="80" alt="image" src="https://github.com/user-attachments/assets/34453da8-78cd-4a22-877e-759a64b4a9e7" />
-
 Then press on Download Zip\
-<img width="502" height="433" alt="image" src="https://github.com/user-attachments/assets/b3af3d76-3269-4ef2-bede-ac71b06cb76f" />
+<img width="501" height="512" alt="image" src="https://github.com/user-attachments/assets/b1286a58-1dc6-4fc6-9fec-f2963425dfee" />
 
 After downloading a Zip file of all the code, you will need to extract all to a preferred area\
 Once it has been extracted locate the file and open it and this will appear\
-<img width="295" height="80" alt="image" src="https://github.com/user-attachments/assets/48719020-694f-4907-a96e-9286799ff606" />
-
-Then open WindowsFormApp1 and this will appear\
-<img width="285" height="643" alt="image" src="https://github.com/user-attachments/assets/bcfe2aa8-f128-4fb3-bf1b-0c06816e034b" />
-
-To run the program click WindowsFormApp1.exe to run the program.
+To run the program click WindowsFormApp1.exe to run the program.\
+<img width="760" height="25" alt="image" src="https://github.com/user-attachments/assets/5fb9a9e5-3470-43d8-b9e0-1011918e510f" />
 
 # Simple Guide To How The Circuit Smulator Works
 When program starts it will start in this form:\
