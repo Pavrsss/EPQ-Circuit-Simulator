@@ -1,4 +1,4 @@
-# Extended Project Qualification : Can I Build A Circuit Simulator?
+# Extended Project Qualification : How accurately can a circuit simulator model current and voltage for teaching students in a simpler way?
 This is a project created on Microsoft Visual Studio 2022, in a windows app form.
 Currently this project has 1 design and is close to finishing its second design.
 
