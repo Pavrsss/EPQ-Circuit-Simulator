@@ -1,6 +1,6 @@
 # Extended Project Qualification : How accurately can a circuit simulator model current and voltage for teaching students in a simpler way?
-This is a project created on Microsoft Visual Studio 2022, in a windows app form.
-Currently this project has 1 design and is close to finishing its second design.
+I would greatly appreciate if you would give feed back at this google forms\
+https://docs.google.com/forms/d/e/1FAIpQLSflzDwWkielsIaRZMcAvbKBltmQ1VC3UBLMxrc0vKaa8w7seQ/viewform
 
 # Tutorial on how to download and run the program
 Press on <> Code at the top\
